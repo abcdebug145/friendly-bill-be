@@ -1,0 +1,32 @@
+# Build
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE / OS
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.vscode/
+*.swp
+Thumbs.db
+.DS_Store
+
+# Env & secrets (never commit)
+.env
+.env.*
+!.env.example
+*.env
+env.local
+# YAML config (secrets were in application.yaml; use application.properties + env)
+**/application*.yaml
+**/application*.yml
+**/*.yaml
+**/*.yml
+!.github/**/*.yaml
+!.github/**/*.yml
+
+# Logs / scratch
+*.log
+build_output.txt
