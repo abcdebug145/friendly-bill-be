@@ -1,6 +1,10 @@
 # Build
 target/
 !.mvn/wrapper/maven-wrapper.jar
+*.class
+
+# Spring Initializr leftovers (optional)
+HELP.md
 
 # IDE / OS
 .idea/
